@@ -1,1 +1,3 @@
-Welcome to the satsang wiki!
+Welcome to the Swaminarayan Satsang wiki!
+
+Vachanamrut
