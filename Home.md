@@ -6,7 +6,7 @@ Vachanamrut
     + [[Panchala 1|Panchala 1#thought]]
 
 + સિદ્ધાંત - Siddhant
-    + [[Panchala 1|Panchala 1]]
+    + [[Panchala 1|Panchala 1#siddhant]]
 
 + પંચ વિષયની નિવૃત્તિ - Panch Vishay
-    + [[Panchala 1|Panchala 1]]
+    + [[Panchala 1|Panchala 1#panchvishay]]
