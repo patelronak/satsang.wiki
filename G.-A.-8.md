@@ -1,3 +1,3 @@
 ## Eternal Happiness
 
-How can one attain Eternal Happiness 
+How can `A BHAGWAN'S BHAKTA` attain eternal happiness.
